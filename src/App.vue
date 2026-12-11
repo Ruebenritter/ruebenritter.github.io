@@ -46,7 +46,7 @@ const projects = [
 
     <main id="top" class="mx-auto max-w-[1440px]">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-topline"><span>INDEPENDENT GAME DEVELOPER</span><span>PORTFOLIO / 2026</span></div>
+        <div class="hero-topline"><span>INDEPENDENT GAME DEVELOPER</span><span>PORTFOLIO / GAME DEV</span></div>
         <div class="hero-content">
           <p class="eyebrow"><span class="status-dot"></span> HELLO, I'M RUEBENRITTER</p>
           <h1 id="hero-title">Making games.<br /><span>Having fun.</span></h1>
@@ -81,7 +81,7 @@ const projects = [
             <div class="project-art" aria-hidden="true">
               <span class="art-label">A LITTLE SOMETHING<br />MADE TO PLAY</span>
               <span class="art-mark">{{ project.mark }}</span>
-              <span class="art-bottom">RUEBENRITTER® <span>✳</span></span>
+              <span class="art-bottom">RUEBENRITTER <span>✳</span></span>
             </div>
           </article>
         </div>
