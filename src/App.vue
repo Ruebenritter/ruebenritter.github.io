@@ -1,20 +1,16 @@
 <script setup>
-import AboutSection from './components/AboutSection.vue'
-import HeroSection from './components/HeroSection.vue'
-import SiteFooter from './components/SiteFooter.vue'
-import SiteHeader from './components/SiteHeader.vue'
-import WorkSection from './components/WorkSection.vue'
+import SiteHeader from './components/SiteHeader.vue';
+import PaintBackground from './components/PaintBackground.vue';
 </script>
 
 <template>
-  <div class="page-shell">
+  <div>
     <SiteHeader />
-
-    <main id="top" class="mx-auto max-w-[1440px]">
-      <HeroSection />
-      <WorkSection />
-      <AboutSection />
-    </main>
-    <SiteFooter />
+    <PaintBackground />
   </div>
 </template>
+
+
+<style>
+
+</style>

@@ -1,6 +1,6 @@
 <template>
-  <header class="site-header mx-auto flex max-w-[1440px] items-center justify-between">
-    <a class="brand" href="#top" aria-label="Ruebenritter, back to top">RR<span>✳</span></a>
+  <header class="site-header mx-auto flex max-w-400 items-center justify-between">
+    <a class="brand" href="#top" aria-label="Ruebenritter, back to top">RR<span>o_o</span></a>
     <nav class="flex items-center gap-6 sm:gap-10" aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#about">About</a>
