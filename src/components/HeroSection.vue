@@ -12,3 +12,126 @@
     <div class="hero-decoration" aria-hidden="true">✳</div>
   </section>
 </template>
+
+<style scoped>
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 610px;
+  padding: 28px 4.5% 48px;
+  border-radius: 10px;
+  background: #d7cdf8;
+}
+
+.hero-topline,
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.hero-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #24251f55;
+  padding-bottom: 18px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 114px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #24251f;
+}
+
+h1 {
+  margin-top: 27px;
+  font-size: clamp(64px, 9.5vw, 142px);
+  font-weight: 900;
+  letter-spacing: -.065em;
+  line-height: .96;
+}
+
+h1 span {
+  color: #fff;
+}
+
+.hero-bottom {
+  display: flex;
+  max-width: 660px;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 48px;
+}
+
+.hero-bottom p {
+  max-width: 340px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.round-link {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex: none;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 25px;
+  transition: background .2s, color .2s;
+}
+
+.round-link:hover {
+  color: white;
+  background: #24251f;
+}
+
+.hero-decoration {
+  position: absolute;
+  right: 4%;
+  bottom: -180px;
+  color: #c1b1f1;
+  font-size: clamp(300px, 44vw, 640px);
+  line-height: 1;
+  transform: rotate(-15deg);
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 570px;
+    padding: 24px 6% 35px;
+  }
+
+  .hero-topline {
+    font-size: 9px;
+  }
+
+  .hero-content {
+    padding-top: 115px;
+  }
+
+  h1 {
+    font-size: clamp(56px, 12vw, 88px);
+  }
+
+  .hero-decoration {
+    right: -80px;
+    bottom: -40px;
+  }
+}
+</style>

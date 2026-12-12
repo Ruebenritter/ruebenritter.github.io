@@ -18,3 +18,55 @@ import projects from '../data/projects.js'
     </div>
   </section>
 </template>
+
+<style scoped>
+.work-section {
+  padding-top: 130px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  margin-top: 20px;
+  font-size: clamp(54px, 7vw, 96px);
+  font-weight: 900;
+  letter-spacing: -.065em;
+  line-height: .96;
+}
+
+.section-heading h2 span {
+  color: #9e8ae9;
+}
+
+.section-heading > p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.project-list {
+  display: grid;
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .work-section {
+    padding-top: 85px;
+  }
+
+  .section-heading > p {
+    display: none;
+  }
+}
+</style>
