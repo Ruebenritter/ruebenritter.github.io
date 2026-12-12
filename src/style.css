@@ -2,7 +2,7 @@
 
 :root {
   font-family: Arial, Helvetica, sans-serif;
-  color: #24251f;
+  color: oklch(26.2% 0.051 172.552);
   background: #f3f2ea;
   font-synthesis: none;
   scroll-behavior: smooth;

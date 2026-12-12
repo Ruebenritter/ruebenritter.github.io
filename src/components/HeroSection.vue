@@ -20,7 +20,7 @@
   min-height: 610px;
   padding: 28px 4.5% 48px;
   border-radius: 10px;
-  background: #d7cdf8;
+  background: #553f9e;
 }
 
 .hero-topline,

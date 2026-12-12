@@ -1,6 +1,7 @@
 <script setup>
 import ProjectCard from './ProjectCard.vue'
 import projects from '../data/projects.js'
+import BasicCard from './BasicCard.vue';
 </script>
 
 <template>
@@ -14,6 +15,7 @@ import projects from '../data/projects.js'
     </div>
 
     <div class="project-list">
+        <BasicCard id="basic-card" :card="{ title: 'Basic Card Title', description: 'This is a basic card description.' }" />
       <ProjectCard v-for="project in projects" :key="project.number" :project="project" />
     </div>
   </section>
