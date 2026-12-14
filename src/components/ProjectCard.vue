@@ -8,20 +8,24 @@ defineProps({
 </script>
 
 <template>
-  <article :id="`project-${project.number}`" class="project-card" :class="project.theme">
+  <article :id="`project-${project.number}`" class="project-card">
     <div class="project-copy">
-      <div class="project-meta"><span>{{ project.category }}</span><span>{{ project.number }} / 03</span></div>
+      <div class="project-meta"><span>Entry {{ project.number }}</span><span>{{ project.category }}</span></div>
       <div class="project-details">
-        <h3>{{ project.title }}<span>.</span></h3>
+        <h3>{{ project.title }}</h3>
         <p>{{ project.description }}</p>
         <div class="tags"><span v-for="tag in project.tags" :key="tag">{{ tag }}</span></div>
       </div>
-      <a class="project-link" :href="project.url">VIEW ON GITHUB <span aria-hidden="true">↗</span></a>
+      <a class="project-link" :href="project.url">View on GitHub <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="project-art" aria-hidden="true">
-      <span class="art-label">A LITTLE SOMETHING<br />MADE TO PLAY</span>
-      <span class="art-mark">{{ project.mark }}</span>
-      <span class="art-bottom">RUEBENRITTER <span>✳</span></span>
+    <figure v-if="project.image" class="project-figure">
+      <div class="image-mat"><img :src="project.image" :alt="project.imageAlt" /></div>
+      <figcaption><span>Fig. {{ project.number }} / Gameplay</span><span>{{ project.title }}</span></figcaption>
+    </figure>
+    <div v-else class="project-folio" aria-hidden="true">
+      <span>Selected work / {{ project.year || 'Undated' }}</span>
+      <span class="folio-number">{{ project.number }}</span>
+      <span class="folio-title">{{ project.title }}</span>
     </div>
   </article>
 </template>
@@ -29,27 +33,26 @@ defineProps({
 <style scoped>
 .project-card {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 520px;
-  padding: 14px;
-  border: 1px solid var(--color-green-950);
-  border-radius: 4px;
-  background: var(--color-stone-50);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 7%;
+  padding: 38px 0 64px;
+  border-top: 1px solid var(--color-stone-400);
+  scroll-margin-top: 24px;
 }
 
 .project-copy {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 24px 6% 25px 4%;
+  min-height: 340px;
 }
 
 .project-meta,
-.art-label,
-.art-bottom {
+.project-figure figcaption,
+.project-folio > span:first-child {
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: .1em;
+  text-transform: uppercase;
 }
 
 .project-meta {
@@ -59,24 +62,20 @@ defineProps({
 }
 
 .project-details {
-  padding: 60px 0;
+  padding: 50px 0;
 }
 
 .project-details h3 {
   max-width: 500px;
-  font-size: 64px;
-  font-weight: 900;
+  font-size: 48px;
+  font-weight: 800;
   letter-spacing: 0;
-  line-height: .96;
-}
-
-.project-details h3 span {
-  color: var(--color-orange-700);
+  line-height: 1.02;
 }
 
 .project-details > p {
   max-width: 380px;
-  margin-top: 25px;
+  margin-top: 20px;
   font-size: 16px;
   line-height: 1.6;
 }
@@ -84,15 +83,13 @@ defineProps({
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 28px;
+  gap: 6px 16px;
+  margin-top: 24px;
 }
 
 .tags span {
-  border: 1px solid var(--color-green-800);
-  border-radius: 3px;
-  padding: 8px 12px;
-  font-size: 11px;
+  color: var(--color-green-800);
+  font-size: 12px;
   font-weight: 700;
 }
 
@@ -100,9 +97,8 @@ defineProps({
   width: fit-content;
   border-bottom: 1px solid;
   padding-bottom: 8px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: .08em;
 }
 
 .project-link span {
@@ -110,80 +106,82 @@ defineProps({
   font-size: 16px;
 }
 
-.project-art {
-  position: relative;
+.project-figure {
+  margin: 0;
+}
+
+.image-mat {
   display: flex;
-  overflow: hidden;
-  min-height: 400px;
+  align-items: center;
+  min-height: 300px;
+  padding: 20px;
+  background: var(--color-stone-200);
+}
+
+.image-mat img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-figure figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 12px;
+  color: var(--color-green-800);
+}
+
+.project-folio {
+  display: flex;
+  min-height: 340px;
   flex-direction: column;
   justify-content: space-between;
-  padding: 25px;
-  border-radius: 5px;
+  padding: 24px;
+  background: var(--color-stone-200);
+  color: var(--color-green-950);
 }
 
-.project-card.lime .project-art {
-  background: var(--color-green-300);
-}
-
-.project-card.pink .project-art {
-  background: var(--color-orange-300);
-}
-
-.project-card.blue .project-art {
-  background: var(--color-sky-300);
-}
-
-.art-label {
-  line-height: 1.5;
-}
-
-.art-mark {
+.folio-number {
   align-self: center;
-  font-family: "Bricolage Grotesque", sans-serif;
-  font-size: 220px;
-  font-weight: 900;
-  letter-spacing: 0;
+  font-family: Georgia, serif;
+  font-size: 120px;
+  font-style: italic;
   line-height: 1;
-  transform: rotate(-12deg);
 }
 
-.art-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-}
-
-.art-bottom span {
-  font-size: 30px;
-  line-height: 1;
+.folio-title {
+  align-self: end;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
 }
 
 @media (max-width: 700px) {
   .project-card {
-    position: relative;
-    top: auto;
     grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px 0 50px;
   }
 
   .project-copy {
-    min-height: 360px;
-    padding: 20px 4%;
+    min-height: auto;
   }
 
   .project-details {
-    padding: 45px 0;
+    padding: 36px 0;
   }
 
   .project-details h3 {
-    font-size: 46px;
+    font-size: 38px;
   }
 
-  .project-art {
-    min-height: 300px;
+  .project-folio {
+    min-height: 240px;
   }
 
-  .art-mark {
-    font-size: 160px;
+  .image-mat {
+    min-height: 180px;
   }
 }
 </style>

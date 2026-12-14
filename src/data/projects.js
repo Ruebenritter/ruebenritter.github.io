@@ -1,3 +1,5 @@
+import oneButtonPreview from '../assets/images/projects/one-button-trolley.png'
+
 export default [
   {
     number: '01',
@@ -31,5 +33,7 @@ export default [
     url: 'https://github.com/Ruebenritter/theonebuttongame',
     theme: 'blue',
     mark: '1',
+    image: oneButtonPreview,
+    imageAlt: 'The trolley problem level in The One Button Game',
   },
 ]

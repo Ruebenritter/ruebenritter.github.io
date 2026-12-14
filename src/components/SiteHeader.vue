@@ -84,8 +84,7 @@ h1 em {
   max-width: 100%;
   height: auto;
   max-height: 280px;
-  border: 1px solid;
-  border-image: linear-gradient(to bottom, var(--color-stone-50), #1b1b1b) 1;
+  border: 1px solid black;
   object-fit: contain;
 }
 

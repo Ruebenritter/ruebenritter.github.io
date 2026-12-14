@@ -1,12 +1,12 @@
 <template>
   <section id="about" class="about-section">
     <div>
-      <p class="eyebrow">A LITTLE ABOUT ME</p>
-      <h2>Play is a<br /><span>good place to start.</span></h2>
+      <p class="eyebrow">A note about the author</p>
+      <h2>Play is a<br /><em>good place to start.</em></h2>
     </div>
     <div class="about-copy">
       <p>I'm Ruebenritter, a game developer who likes making things, trying ideas, and seeing where they go.</p>
-      <a href="https://github.com/Ruebenritter">MORE ON GITHUB <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/Ruebenritter">More on GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 </template>
@@ -18,30 +18,29 @@
   gap: 10px;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: .1em;
+  text-transform: uppercase;
 }
 
 .about-section {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 50px;
-  margin-top: 130px;
-  padding: 75px 5%;
-  border-radius: 4px;
-  background: var(--color-green-900);
-  color: var(--color-stone-50);
+  margin-top: 64px;
+  padding: 60px 0 90px;
+  border-top: 1px solid var(--color-stone-400);
 }
 
 .about-section h2 {
   margin-top: 20px;
-  font-size: 72px;
-  font-weight: 900;
+  font-size: 52px;
+  font-weight: 800;
   letter-spacing: 0;
   line-height: .96;
 }
 
-.about-section h2 span {
-  color: var(--color-sky-300);
+.about-section h2 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
 }
 
 .about-copy {
@@ -54,9 +53,10 @@
 .about-copy a {
   display: inline-block;
   margin-top: 35px;
-  font-size: 11px;
+  border-bottom: 1px solid;
+  padding-bottom: 8px;
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: .1em;
 }
 
 .about-copy a:hover {
@@ -68,12 +68,12 @@
   .about-section {
     grid-template-columns: 1fr;
     gap: 35px;
-    margin-top: 85px;
-    padding: 50px 7%;
+    margin-top: 35px;
+    padding: 45px 0 70px;
   }
 
   .about-section h2 {
-    font-size: 44px;
+    font-size: 38px;
   }
 }
 </style>

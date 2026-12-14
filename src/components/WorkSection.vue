@@ -5,7 +5,7 @@ import projects from '../data/projects.js'
 
 <template>
   <section class="work-section" aria-labelledby="work-title">
-    <h2 id="work-title" class="section-heading">Project details</h2>
+    <h2 id="work-title" class="section-heading">Selected work / Detailed entries</h2>
 
     <div class="project-list">
       <ProjectCard v-for="project in projects" :key="project.number" :project="project" />
@@ -15,14 +15,13 @@ import projects from '../data/projects.js'
 
 <style scoped>
 .work-section {
-  padding-top: 90px;
+  padding-top: 100px;
 }
 
 .section-heading {
   margin-bottom: 22px;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: .1em;
   text-transform: uppercase;
 }
 
