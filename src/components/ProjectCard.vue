@@ -88,7 +88,7 @@ defineProps({
 }
 
 .tags span {
-  color: var(--color-green-800);
+  color: var(--color-sky-800);
   font-size: 12px;
   font-weight: 700;
 }
@@ -129,7 +129,7 @@ defineProps({
   justify-content: space-between;
   gap: 16px;
   padding-top: 12px;
-  color: var(--color-green-800);
+  color: var(--color-sky-800);
 }
 
 .project-folio {
@@ -139,7 +139,7 @@ defineProps({
   justify-content: space-between;
   padding: 24px;
   background: var(--color-stone-200);
-  color: var(--color-green-950);
+  color: var(--color-sky-950);
 }
 
 .folio-number {

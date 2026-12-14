@@ -6,8 +6,7 @@ import projects from '../data/projects.js'
   <section id="work" class="overview" aria-labelledby="overview-title">
     <div class="overview-heading">
       <div>
-        <p class="section-label">Selected work / Index</p>
-        <h2 id="overview-title">An index of <em>things made.</em></h2>
+        <h3 id="overview-title">Index</h3>
       </div>
       <span class="project-count">{{ String(projects.length).padStart(2, '0') }} entries</span>
     </div>
@@ -31,7 +30,7 @@ import projects from '../data/projects.js'
 .overview { padding-top: 56px; }
 .overview-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 28px; }
 .section-label, .project-count, .card-top, .card-meta { font-size: 11px; font-weight: 800; text-transform: uppercase; }
-.section-label { margin-bottom: 14px; color: var(--color-green-800); }
+.section-label { margin-bottom: 14px; color: var(--color-sky-800); }
 .overview-heading h2 { font-size: 32px; font-weight: 800; line-height: 1.15; }
 .overview-heading h2 em { font-family: Georgia, serif; font-weight: 400; }
 .project-count { white-space: nowrap; }
@@ -42,7 +41,7 @@ import projects from '../data/projects.js'
 .card-top span:last-child { font-size: 20px; line-height: 1; }
 .card-copy h3 { font-size: 23px; font-weight: 800; line-height: 1.1; }
 .card-copy p { max-width: 340px; margin-top: 10px; font-size: 14px; line-height: 1.5; }
-.card-meta { color: var(--color-green-800); }
+.card-meta { color: var(--color-sky-800); }
 @media (max-width: 800px) { .overview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 550px) {
   .overview { padding-top: 40px; }

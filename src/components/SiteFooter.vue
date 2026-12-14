@@ -8,7 +8,7 @@
 .site-footer {
   min-height: 120px;
   border-top: 1px solid var(--color-stone-400);
-  color: var(--color-green-900);
+  color: var(--color-sky-900);
   font-size: 11px;
   font-weight: 800;
 }
