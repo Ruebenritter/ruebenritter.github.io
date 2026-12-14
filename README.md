@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Run `npm run build` to generate the static site in `dist`, and `npm run preview` to preview the production build. Edit the project list in `src/App.vue` to update the featured work.
+Run `npm run build` to generate the static site in `dist`, and `npm run preview` to preview the production build. Edit the project list in `src/data/projects.js` to update the overview and featured work.
 
 ## Deployment
 
