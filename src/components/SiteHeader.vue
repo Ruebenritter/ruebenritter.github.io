@@ -1,3 +1,7 @@
+<script setup>
+import { Gamepad2, Mail, MapPin } from '@lucide/vue'
+</script>
+
 <template>
   <header class="site-header mx-auto max-w-360">
     <div class="masthead-title">
@@ -5,16 +9,15 @@
     </div>
 
     <div class="portrait">
-      <img src="../assets/images/portraits/Portrait45.png" alt="Portrait of Leon Ferdinand Theodor Zeitler with his dog" />
+      <img class="border-2 border-stone-800" src="../assets/images/portraits/Portrait45.png" alt="Portrait of Leon Ferdinand Theodor Zeitler with his dog" />
     </div>
 
     <div class="profile">
-      <p class="profile-heading">TOP SECRET</p>
       <dl>
-        <div><dt>Occupation</dt><dd>Game developer</dd></div>
-        <div><dt>Location</dt><dd>Regensburg, Germany</dd></div>
-        <div><dt>Contact</dt><dd><a href="mailto:leon.zeitler@gmx.de">leon.zeitler@gmx.de</a></dd></div>
-        <div><dt>GitHub</dt><dd><a href="https://github.com/Ruebenritter">Ruebenritter <span aria-hidden="true">↗</span></a></dd></div>
+        <div><dt><Gamepad2 aria-hidden="true" /><span class="sr-only">Occupation</span></dt><dd>Game developer</dd></div>
+        <div><dt><MapPin aria-hidden="true" /><span class="sr-only">Location</span></dt><dd>Regensburg, Germany</dd></div>
+        <div><dt><Mail aria-hidden="true" /><span class="sr-only">Contact</span></dt><dd><a href="mailto:leon.zeitler@gmx.de">leon.zeitler@gmx.de</a></dd></div>
+        <div><dt><span class="github-icon" aria-hidden="true"></span><span class="sr-only">GitHub</span></dt><dd><a href="https://github.com/Ruebenritter">Ruebenritter <span aria-hidden="true">↗</span></a></dd></div>
       </dl>
     </div>
   </header>
@@ -37,8 +40,7 @@
   gap: 30px;
 }
 
-.eyebrow,
-.profile-heading {
+.eyebrow {
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0;
@@ -78,15 +80,8 @@ h1 em {
 .profile {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
+  justify-content: flex-end;
   padding: 3px 0;
-}
-
-.profile-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
 }
 
 dl {
@@ -95,16 +90,18 @@ dl {
 
 dl div {
   display: grid;
-  grid-template-columns: 90px minmax(0, 1fr);
-  gap: 8px;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
   padding: 9px 0;
-  border-top: 1px solid var(--color-stone-300);
   font-size: 13px;
   line-height: 1.4;
 }
 
 dt { color: var(--color-green-800); }
-dd { margin: 0; font-weight: 700; }
+dt svg, .github-icon { display: block; width: 18px; height: 18px; }
+.github-icon { background: currentColor; mask: url('../assets/icons/github-light.svg') center / contain no-repeat; }
+dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
 dd a { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
