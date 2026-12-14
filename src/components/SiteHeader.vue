@@ -22,19 +22,20 @@
 }
 
 .brand {
+  font-family: "Bricolage Grotesque", sans-serif;
   font-size: 27px;
   font-weight: 900;
-  letter-spacing: -3px;
+  letter-spacing: 0;
 }
 
 .brand span {
-  color: #8d78e9;
+  color: var(--color-orange-700);
   margin-left: 4px;
 }
 
 .nav-github {
-  border: 1px solid #24251f;
-  border-radius: 100px;
+  border: 1px solid var(--color-green-950);
+  border-radius: 3px;
   padding: 11px 17px;
 }
 

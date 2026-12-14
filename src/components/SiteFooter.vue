@@ -7,6 +7,7 @@
 <style scoped>
 .site-footer {
   min-height: 120px;
+  color: var(--color-green-900);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .1em;

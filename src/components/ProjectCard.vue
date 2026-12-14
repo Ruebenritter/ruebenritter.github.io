@@ -12,7 +12,7 @@ defineProps({
     <div class="project-copy">
       <div class="project-meta"><span>{{ project.category }}</span><span>{{ project.number }} / 03</span></div>
       <div class="project-details">
-        <h3 class="text-stone-900 font-semibold">{{ project.title }}<span>.</span></h3>
+        <h3>{{ project.title }}<span>.</span></h3>
         <p>{{ project.description }}</p>
         <div class="tags"><span v-for="tag in project.tags" :key="tag">{{ tag }}</span></div>
       </div>
@@ -28,15 +28,13 @@ defineProps({
 
 <style scoped>
 .project-card {
-  position: sticky;
-  top: 16px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 520px;
   padding: 14px;
-  border: 1px solid #deddd5;
-  border-radius: 12px;
-  background: #faf9f4;
+  border: 1px solid var(--color-green-950);
+  border-radius: 4px;
+  background: var(--color-stone-50);
 }
 
 .project-copy {
@@ -66,14 +64,14 @@ defineProps({
 
 .project-details h3 {
   max-width: 500px;
-  font-size: clamp(49px, 5.3vw, 76px);
+  font-size: 64px;
   font-weight: 900;
-  letter-spacing: -.065em;
+  letter-spacing: 0;
   line-height: .96;
 }
 
 .project-details h3 span {
-  color: #9e8ae9;
+  color: var(--color-orange-700);
 }
 
 .project-details > p {
@@ -91,8 +89,8 @@ defineProps({
 }
 
 .tags span {
-  border: 1px solid #c8c8bf;
-  border-radius: 100px;
+  border: 1px solid var(--color-green-800);
+  border-radius: 3px;
   padding: 8px 12px;
   font-size: 11px;
   font-weight: 700;
@@ -124,15 +122,15 @@ defineProps({
 }
 
 .project-card.lime .project-art {
-  background: #d9e89e;
+  background: var(--color-green-300);
 }
 
 .project-card.pink .project-art {
-  background: #f4c1c6;
+  background: var(--color-orange-300);
 }
 
 .project-card.blue .project-art {
-  background: #b7d8eb;
+  background: var(--color-sky-300);
 }
 
 .art-label {
@@ -141,9 +139,10 @@ defineProps({
 
 .art-mark {
   align-self: center;
-  font-size: clamp(130px, 18vw, 270px);
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 220px;
   font-weight: 900;
-  letter-spacing: -.1em;
+  letter-spacing: 0;
   line-height: 1;
   transform: rotate(-12deg);
 }
@@ -173,6 +172,10 @@ defineProps({
 
   .project-details {
     padding: 45px 0;
+  }
+
+  .project-details h3 {
+    font-size: 46px;
   }
 
   .project-art {

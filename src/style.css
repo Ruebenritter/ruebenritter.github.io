@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  font-family: Arial, Helvetica, sans-serif;
-  color: oklch(26.2% 0.051 172.552);
-  background: #f3f2ea;
+  font-family: "DM Sans", sans-serif;
+  color: var(--color-green-950);
+  background: var(--color-stone-50);
   font-synthesis: none;
   scroll-behavior: smooth;
 }
@@ -23,12 +23,14 @@ a {
 }
 
 a:focus-visible {
-  outline: 3px solid #6b4eff;
+  outline: 3px solid var(--color-orange-700);
   outline-offset: 5px;
 }
 
 .page-shell {
   padding: 0 4%;
+  background-image: linear-gradient(var(--color-stone-200) 1px, transparent 1px);
+  background-size: 100% 80px;
 }
 
 h1,
@@ -36,6 +38,12 @@ h2,
 h3,
 p {
   margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Bricolage Grotesque", sans-serif;
 }
 
 @media (prefers-reduced-motion: reduce) {

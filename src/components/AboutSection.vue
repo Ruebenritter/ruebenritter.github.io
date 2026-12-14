@@ -27,21 +27,21 @@
   gap: 50px;
   margin-top: 130px;
   padding: 75px 5%;
-  border-radius: 10px;
-  background: #24251f;
-  color: #f3f2ea;
+  border-radius: 4px;
+  background: var(--color-green-900);
+  color: var(--color-stone-50);
 }
 
 .about-section h2 {
   margin-top: 20px;
-  font-size: clamp(50px, 6vw, 86px);
+  font-size: 72px;
   font-weight: 900;
-  letter-spacing: -.065em;
+  letter-spacing: 0;
   line-height: .96;
 }
 
 .about-section h2 span {
-  color: #b4a1f0;
+  color: var(--color-sky-300);
 }
 
 .about-copy {
@@ -70,6 +70,10 @@
     gap: 35px;
     margin-top: 85px;
     padding: 50px 7%;
+  }
+
+  .about-section h2 {
+    font-size: 44px;
   }
 }
 </style>

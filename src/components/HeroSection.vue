@@ -17,10 +17,11 @@
 .hero {
   position: relative;
   overflow: hidden;
-  min-height: 610px;
+  min-height: 570px;
   padding: 28px 4.5% 48px;
-  border-radius: 10px;
-  background: #553f9e;
+  border-radius: 4px;
+  color: var(--color-green-950);
+  background: var(--color-sky-300);
 }
 
 .hero-topline,
@@ -34,7 +35,7 @@
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  border-bottom: 1px solid #24251f55;
+  border-bottom: 1px solid var(--color-green-800);
   padding-bottom: 18px;
 }
 
@@ -54,19 +55,20 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #24251f;
+  background: var(--color-orange-700);
 }
 
 h1 {
   margin-top: 27px;
-  font-size: clamp(64px, 9.5vw, 142px);
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 96px;
   font-weight: 900;
-  letter-spacing: -.065em;
+  letter-spacing: 0;
   line-height: .96;
 }
 
 h1 span {
-  color: #fff;
+  color: var(--color-orange-800);
 }
 
 .hero-bottom {
@@ -97,16 +99,16 @@ h1 span {
 }
 
 .round-link:hover {
-  color: white;
-  background: #24251f;
+  color: var(--color-white);
+  background: var(--color-green-950);
 }
 
 .hero-decoration {
   position: absolute;
   right: 4%;
   bottom: -180px;
-  color: #c1b1f1;
-  font-size: clamp(300px, 44vw, 640px);
+  color: var(--color-green-600);
+  font-size: 480px;
   line-height: 1;
   transform: rotate(-15deg);
 }
@@ -126,12 +128,14 @@ h1 span {
   }
 
   h1 {
-    font-size: clamp(56px, 12vw, 88px);
+    font-size: 48px;
   }
 
   .hero-decoration {
-    right: -80px;
-    bottom: -40px;
+    top: 70px;
+    right: 6%;
+    bottom: auto;
+    font-size: 100px;
   }
 }
 </style>

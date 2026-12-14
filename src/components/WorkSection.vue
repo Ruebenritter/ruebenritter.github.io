@@ -1,7 +1,6 @@
 <script setup>
 import ProjectCard from './ProjectCard.vue'
 import projects from '../data/projects.js'
-import BasicCard from './BasicCard.vue';
 </script>
 
 <template>
@@ -15,7 +14,6 @@ import BasicCard from './BasicCard.vue';
     </div>
 
     <div class="project-list">
-        <BasicCard id="basic-card" :card="{ title: 'Basic Card Title', description: 'This is a basic card description.' }" />
       <ProjectCard v-for="project in projects" :key="project.number" :project="project" />
     </div>
   </section>
@@ -42,14 +40,14 @@ import BasicCard from './BasicCard.vue';
 
 .section-heading h2 {
   margin-top: 20px;
-  font-size: clamp(54px, 7vw, 96px);
+  font-size: 82px;
   font-weight: 900;
-  letter-spacing: -.065em;
+  letter-spacing: 0;
   line-height: .96;
 }
 
 .section-heading h2 span {
-  color: #9e8ae9;
+  color: var(--color-orange-700);
 }
 
 .section-heading > p {
@@ -65,6 +63,10 @@ import BasicCard from './BasicCard.vue';
 @media (max-width: 700px) {
   .work-section {
     padding-top: 85px;
+  }
+
+  .section-heading h2 {
+    font-size: 48px;
   }
 
   .section-heading > p {
