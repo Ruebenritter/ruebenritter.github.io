@@ -1,11 +1,11 @@
 <template>
   <section id="about" class="about-section">
     <div>
-      <p class="eyebrow">A note about the author</p>
-      <h2>Play is a<br /><em>good place to start.</em></h2>
+      <p class="eyebrow">Oscar Wilde (1854–1900)</p>
+      <h2>The only way to get rid of a temptation<br/><em>is to yield to it. </em></h2>
     </div>
     <div class="about-copy">
-      <p>I'm Ruebenritter, a game developer who likes making things, trying ideas, and seeing where they go.</p>
+      <p>Not enough? Maybe there is</p>
       <a href="https://github.com/Ruebenritter">More on GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </section>
