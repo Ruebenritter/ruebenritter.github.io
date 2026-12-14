@@ -28,7 +28,7 @@ export default [
     title: 'The One Button Game',
     category: 'GAME JAM / GODOT',
     description: 'A submission for the GDR Summer Game Jam.',
-    year: null,
+    year: 'Late 2025',
     tags: ['Godot', 'GDScript', 'Game jam'],
     url: 'https://github.com/Ruebenritter/theonebuttongame',
     theme: 'blue',
