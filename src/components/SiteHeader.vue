@@ -1,20 +1,19 @@
 <template>
-  <header class="site-header mx-auto max-w-[1440px]">
+  <header class="site-header mx-auto max-w-360">
     <div class="masthead-title">
-      <p class="eyebrow">Selected work<span>.</span></p>
-      <h1>The Selected <em>writings</em> of Leon Ferdinand Theodor Zeitler<span>.</span></h1>
+      <h1><em>Fragments And Selected Writings of <br></em>Leon Ferdinand Theodor Zeitler</h1>
     </div>
 
     <div class="portrait">
-      <img src="../assets/images/prtrait-deb.jpg" alt="Portrait of Leon Ferdinand Theodor Zeitler" />
+      <img src="../assets/images/portraits/Portrait45.png" alt="Portrait of Leon Ferdinand Theodor Zeitler with his dog" />
     </div>
 
     <div class="profile">
-      <p class="profile-heading">THE DETAILS</p>
+      <p class="profile-heading">TOP SECRET</p>
       <dl>
         <div><dt>Occupation</dt><dd>Game developer</dd></div>
-        <div><dt>Location</dt><dd>Not provided</dd></div>
-        <div><dt>Contact</dt><dd>Not provided</dd></div>
+        <div><dt>Location</dt><dd>Regensburg, Germany</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:leon.zeitler@gmx.de">leon.zeitler@gmx.de</a></dd></div>
         <div><dt>GitHub</dt><dd><a href="https://github.com/Ruebenritter">Ruebenritter <span aria-hidden="true">↗</span></a></dd></div>
       </dl>
     </div>
@@ -64,17 +63,16 @@ h1 em {
 }
 
 .portrait {
-  min-height: 220px;
-  overflow: hidden;
-  background: var(--color-stone-200);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .portrait img {
-  width: 100%;
-  height: 100%;
+  max-width: 100%;
+  height: auto;
   max-height: 280px;
-  object-fit: cover;
-  object-position: center 28%;
+  object-fit: contain;
 }
 
 .profile {
@@ -119,7 +117,6 @@ dd a { text-decoration: underline; text-underline-offset: 3px; }
   .site-header { grid-template-columns: minmax(0, 1fr) 110px; gap: 18px; padding: 28px 0; }
   .masthead-title { gap: 22px; }
   h1 { font-size: 30px; }
-  .portrait { min-height: 180px; }
   .profile dl { grid-template-columns: 1fr; }
 }
 </style>
