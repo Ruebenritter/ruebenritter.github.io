@@ -8,7 +8,7 @@ defineProps({
 </script>
 
 <template>
-  <article class="project-card" :class="project.theme">
+  <article :id="`project-${project.number}`" class="project-card" :class="project.theme">
     <div class="project-copy">
       <div class="project-meta"><span>{{ project.category }}</span><span>{{ project.number }} / 03</span></div>
       <div class="project-details">
