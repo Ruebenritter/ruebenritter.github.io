@@ -1,25 +1,23 @@
 <script setup>
-import projects from '../data/projects.js'
+import categories from '../data/categories.js'
 </script>
 
 <template>
   <section id="work" class="overview" aria-labelledby="overview-title">
     <div class="overview-heading">
       <div>
-        <h3 id="overview-title">Index</h3>
+        <h3 id="overview-title">Categories</h3>
       </div>
-      <span class="project-count">{{ String(projects.length).padStart(2, '0') }} entries</span>
+      <span class="project-count">{{ String(categories.length).padStart(2, '0') }} categories</span>
     </div>
     <div class="overview-grid">
-      <a v-for="project in projects" :key="project.number" class="overview-card" :href="`#project-${project.number}`">
-        <div class="card-top"><span>No. {{ project.number }}</span><span aria-hidden="true">↘</span></div>
+      <a v-for="(category, index) in categories" :key="category.id" class="overview-card" :href="`#${category.id}`">
+        <div class="card-top"><span>No. {{ String(index + 1).padStart(2, '0') }}</span><span aria-hidden="true">↘</span></div>
         <div class="card-copy">
-          <h3>{{ project.title }}</h3>
-          <p>{{ project.description }}</p>
+          <h3>{{ category.name }}</h3>
         </div>
         <div class="card-meta">
-          <span>{{ project.tags[0] }} / {{ project.tags[2] }}</span>
-          <span :aria-label="project.year ? `Year: ${project.year}` : 'Year not provided'">{{ project.year || 'Undated' }}</span>
+          <span>{{ category.count }} {{ category.count === 1 ? 'entry' : 'entries' }}</span>
         </div>
       </a>
     </div>

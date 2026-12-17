@@ -1,6 +1,7 @@
 <script setup>
 import AboutSection from './components/AboutSection.vue'
 import ProjectOverview from './components/ProjectOverview.vue'
+import ShowcaseSection from './components/ShowcaseSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import SiteHeader from './components/SiteHeader.vue'
 import WorkSection from './components/WorkSection.vue'
@@ -13,6 +14,7 @@ import WorkSection from './components/WorkSection.vue'
     <main class="mx-auto max-w-[1440px]">
       <ProjectOverview />
       <WorkSection />
+      <ShowcaseSection />
       <AboutSection />
     </main>
     <SiteFooter />

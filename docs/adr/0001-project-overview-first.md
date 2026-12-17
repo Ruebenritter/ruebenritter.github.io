@@ -1,6 +1,6 @@
 # 1. Present a project overview before project details
 
-Status: Accepted
+Status: Superseded by [0002](0002-category-overview.md)
 
 ## Context
 

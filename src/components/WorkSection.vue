@@ -4,8 +4,8 @@ import projects from '../data/projects.js'
 </script>
 
 <template>
-  <section class="work-section" aria-labelledby="work-title">
-    <h2 id="work-title" class="section-heading">Selected work / Detailed entries</h2>
+  <section id="games" class="work-section" aria-labelledby="work-title">
+    <h2 id="work-title" class="section-heading">Games</h2>
 
     <div class="project-list">
       <ProjectCard v-for="project in projects" :key="project.number" :project="project" />
@@ -16,6 +16,7 @@ import projects from '../data/projects.js'
 <style scoped>
 .work-section {
   padding-top: 100px;
+  scroll-margin-top: 24px;
 }
 
 .section-heading {
